@@ -1,0 +1,190 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+@import "@fontsource-variable/noto-sans-armenian";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Geist Variable', 'Noto Sans Armenian Variable', sans-serif;
+    --font-mono: 'Geist Mono Variable', monospace;
+    --color-brand-deep: var(--brand-deep);
+    --color-brand-deep-foreground: var(--brand-deep-foreground);
+    --color-warning: var(--warning);
+    --color-warning-foreground: var(--warning-foreground);
+    --color-primary-hover: var(--primary-hover);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    /* Мир «Правовой протокол»: единая точность углов 4–6px */
+    --radius-sm: 0.25rem;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.375rem;
+    --radius-xl: 0.375rem;
+    --radius-2xl: 0.375rem;
+    --radius-3xl: 0.375rem;
+    --radius-4xl: 0.375rem;
+}
+
+:root {
+    /* Мир «Правовой протокол» — бренд-пара сайта anicom-web */
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.164 0.014 342);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.164 0.014 342);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.164 0.014 342);
+    --primary: oklch(0.5396 0.1463 342.03);
+    --primary-foreground: oklch(0.985 0 0);
+    --primary-hover: oklch(0.47 0.135 342);
+    --brand-deep: oklch(0.3189 0.0906 342.34);
+    --brand-deep-foreground: oklch(0.968 0.006 342);
+    --warning: #C98A2C;
+    --warning-foreground: #120C10;
+    --secondary: oklch(0.97 0.004 342);
+    --secondary-foreground: oklch(0.164 0.014 342);
+    --muted: oklch(0.97 0.004 342);
+    --muted-foreground: oklch(0.556 0.01 342);
+    --accent: oklch(0.962 0.012 342);
+    --accent-foreground: oklch(0.164 0.014 342);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.92 0.008 342);
+    --input: oklch(0.92 0.008 342);
+    --ring: oklch(0.5396 0.1463 342.03);
+    --chart-1: oklch(0.5396 0.1463 342.03);
+    --chart-2: oklch(0.3189 0.0906 342.34);
+    --chart-3: oklch(0.646 0.113 72.5);
+    --chart-4: oklch(0.556 0.01 342);
+    --chart-5: oklch(0.164 0.014 342);
+    --radius: 0.375rem;
+    --sidebar: oklch(1 0 0);
+    --sidebar-foreground: oklch(0.164 0.014 342);
+    --sidebar-primary: oklch(0.5396 0.1463 342.03);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.962 0.012 342);
+    --sidebar-accent-foreground: oklch(0.164 0.014 342);
+    --sidebar-border: oklch(0.92 0.008 342);
+    --sidebar-ring: oklch(0.5396 0.1463 342.03);
+}
+
+.dark {
+    --background: oklch(0.164 0.014 342);
+    --foreground: oklch(0.968 0.006 342);
+    --card: oklch(0.205 0.014 342);
+    --card-foreground: oklch(0.968 0.006 342);
+    --popover: oklch(0.205 0.014 342);
+    --popover-foreground: oklch(0.968 0.006 342);
+    --primary: oklch(0.8 0.1 342);
+    --primary-foreground: oklch(0.17 0.02 342);
+    --primary-hover: oklch(0.86 0.08 342);
+    --brand-deep: oklch(0.24 0.07 342.34);
+    --brand-deep-foreground: oklch(0.968 0.006 342);
+    --warning: #C98A2C;
+    --warning-foreground: #120C10;
+    --secondary: oklch(0.269 0.014 342);
+    --secondary-foreground: oklch(0.968 0.006 342);
+    --muted: oklch(0.269 0.014 342);
+    --muted-foreground: oklch(0.7 0.01 342);
+    --accent: oklch(0.26 0.02 342);
+    --accent-foreground: oklch(0.968 0.006 342);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.8 0.1 342);
+    --chart-1: oklch(0.8 0.1 342);
+    --chart-2: oklch(0.65 0.08 342.34);
+    --chart-3: oklch(0.646 0.113 72.5);
+    --chart-4: oklch(0.7 0.01 342);
+    --chart-5: oklch(0.968 0.006 342);
+    --sidebar: oklch(0.205 0.014 342);
+    --sidebar-foreground: oklch(0.968 0.006 342);
+    --sidebar-primary: oklch(0.8 0.1 342);
+    --sidebar-primary-foreground: oklch(0.17 0.02 342);
+    --sidebar-accent: oklch(0.26 0.02 342);
+    --sidebar-accent-foreground: oklch(0.968 0.006 342);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.8 0.1 342);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+
+  /* Браузерные поверхности — из палитры протокола, не дефолты */
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-foreground);
+  }
+  * {
+    caret-color: var(--primary);
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+}
+
+/* Полоса-брандмауэр сверху: сайдбар начинается под ней (One-Band Rule).
+   Grid-раскладка провайдера: полоса на всю ширину, сайдбар слева, контент справа. */
+:root {
+  --topband-h: 60px;
+}
+
+[data-slot="sidebar-wrapper"] {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+}
+
+[data-slot="sidebar-wrapper"] > header {
+  grid-column: 1 / -1;
+}
+
+[data-slot="sidebar-gap"] {
+  grid-area: 2 / 1;
+}
+
+[data-slot="sidebar-inset"] {
+  grid-area: 2 / 2;
+}
+
+[data-slot="sidebar-container"] {
+  top: var(--topband-h);
+  height: calc(100dvh - var(--topband-h));
+}
