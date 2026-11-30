@@ -16,14 +16,10 @@ export class ApiError extends Error {
   }
 }
 
-// In dev the browser must call the same-origin Vite proxy so SameSite cookies
-// are sent back on /me. The full VITE_API_URL is the proxy's upstream target.
-const apiBaseUrl = import.meta.env.DEV
-  ? '/v1'
-  : (import.meta.env.VITE_API_URL ?? 'http://localhost:3000/v1')
-
 export const api = axios.create({
-  baseURL: apiBaseUrl,
+  // Vite dev and Vercel both proxy /v1 to the backend. Keeping browser
+  // requests same-origin is required for the HttpOnly admin_session cookie.
+  baseURL: '/v1',
   withCredentials: true,
   timeout: 15_000,
 })
